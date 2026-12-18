@@ -98,5 +98,7 @@ Untuk melengkapi laporan tugas/portofolio:
 
 ## Link Demo
 
-- **Live Demo (GitHub Pages / Netlify / Vercel)**: `[Tambahkan URL Demo Anda di sini]`
-- **Repository**: `[Tambahkan URL Repository Anda di sini]`
+- **Live Demo (GitHub Pages / Netlify / Vercel)**: `[https://github.com/mandrash12/Tugas-pemweb-2-company-profile-sekolah]`
+- **Repository**: <img width="1848" height="917" alt="Screenshot 2026-12-18 202704" src="https://github.com/user-attachments/assets/79d28d7a-5bc1-4e32-bfc1-b7c0b30b7518" />
+
+]`
