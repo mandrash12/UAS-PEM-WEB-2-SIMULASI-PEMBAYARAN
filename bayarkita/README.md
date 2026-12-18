@@ -102,3 +102,10 @@ Untuk melengkapi laporan tugas/portofolio:
 - **Repository**: <img width="1848" height="917" alt="Screenshot 2026-12-18 202704" src="https://github.com/user-attachments/assets/79d28d7a-5bc1-4e32-bfc1-b7c0b30b7518" />
 
 ]`
+<img width="1797" height="863" alt="Screenshot 2026-12-18 204022" src="https://github.com/user-attachments/assets/9f3336a5-2d79-4ea9-9532-48deec6ca44e" />
+
+<img width="1405" height="812" alt="Screenshot 2026-12-18 204007" src="https://github.com/user-attachments/assets/f1e90ff6-8ac5-4aa6-a977-f1ccf1a8b986" />
+
+<img width="972" height="835" alt="Screenshot 2026-12-18 204055" src="https://github.com/user-attachments/assets/25403a70-3013-48b8-8d2a-f2427578a116" />
+
+
